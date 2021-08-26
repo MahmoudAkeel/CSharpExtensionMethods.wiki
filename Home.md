@@ -1,4 +1,4 @@
-Introduction
+# Introduction
 
 ***
 
@@ -64,6 +64,37 @@ _return Arabic string name according to the date (السبت, الأحد, الا
 
 _example
 `var arabicDayName =  DateTime.Now.ToArabicDayName(); // 26.08.2021 الخميس`
+
+
+## Enum Extensions
+
+> ### ToNumber
+_Get the equivalent number for the enum
+```
+var defaultWay =  (int) ErrorCodeEnum.NoSettingKeyFound; //  using CAST
+var newWay =  ErrorCodeEnum.NoSettingKeyFound.ToNumber(); // using extension method 
+```
+
+> ### ToNumberString
+_Get the equivalent number for the enum as string, not as a number
+```
+var defaultWay =  ((int)ErrorCodeEnum.NoSettingKeyFound).ToString(); //  using CAST then ToString()
+var newWay =  ErrorCodeEnum.NoSettingKeyFound.ToNumberString(); // using extension method 
+```
+
+## Object Extensions
+
+> ### IsNotNull
+_Validate if the object instance is not null 
+```
+ public void TestMethod(string value)
+        {
+            if (value.IsNotNull())
+            {
+                // ......
+            }
+        }
+```
 
 
 
