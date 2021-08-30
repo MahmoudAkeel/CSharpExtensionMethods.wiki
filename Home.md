@@ -96,5 +96,31 @@ _Validate if the object instance is not null
         }
 ```
 
+## Collection Extensions
+
+> ### AnyGuard
+_working as original **` Any()`** but safe against `Null exception`
+```
+ public void TestMethod(List<string> values)
+        {
+            if (values.AnyGuard())
+            {
+                // ......
+            }
+        }
+```
+
+> ### EmptyOrNull
+_check if ICollection instance is empty or null
+```
+ public void TestMethod(List<string> values)
+        {
+            if (values.EmptyOrNull())
+            {
+                // ......
+            }
+        }
+```
+
 
 
